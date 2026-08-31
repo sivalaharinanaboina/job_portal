@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+job_portal.db
+static/uploads/resumes/*
+!static/uploads/resumes/.gitkeep
+.env
